@@ -40,3 +40,6 @@ dialog{border:0;padding:0;border-radius:16px;width:min(620px,calc(100vw - 28px))
 @media(max-width:430px){.tall .meta{display:none}.tall .steps .chip{display:block;width:30px;height:30px;background-size:28px}.tall .steps li{padding:2px;gap:5px;font-size:0}.tall .steps .now{font-size:15px;padding-right:9px}.tall .ctl{border-left-width:14px;border-right-width:14px}}
 .ctl,.steps li{white-space:nowrap}
 @media(max-width:430px){.tall #top{gap:6px;padding:10px 8px}.tall #top .row{gap:0}.tall .steps{padding:3px;gap:2px}.tall .steps .chip{width:28px;height:28px;background-size:26px}}
+
+a.btn{display:inline-grid;place-items:center;text-decoration:none;color:var(--on)}.cardview{display:block;width:100%;max-width:430px;margin:0 auto 14px;border:1px solid var(--line);border-radius:12px}.keep{justify-content:center}.panel ol.rules{margin-bottom:14px}
+@media print{@page{size:A4 portrait;margin:12mm}html,body{height:auto;overflow:visible;background:#fff}#world,#top,#main,#load,dialog .head,dialog .keep,dialog .small{display:none!important}dialog[open]{position:static;display:block;width:auto;max-width:none;max-height:none;margin:0;overflow:visible}.sheet{padding:0}.cardview{max-width:none;width:auto;height:255mm;border:0}}

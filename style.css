@@ -73,3 +73,6 @@ dialog.wide{width:min(1120px,calc(100vw - 28px))}.trail{display:grid;grid-templa
 @media(max-width:900px){.trail{grid-template-columns:1fr 1fr}}@media(max-width:560px){.trail{grid-template-columns:1fr}.lead2{grid-template-columns:1fr 104px;gap:12px}.lead2 .num{font-size:40px}.paper{padding:14px 12px;overflow:auto}.tens{grid-template-columns:repeat(4,1fr)}.cards{grid-template-columns:1fr}.board .row{flex-wrap:wrap}}
 @media print{#ear{display:none!important}dialog.wide{width:auto}.paper{border:0;padding:0;font-size:11.5pt;overflow:visible}.p1 .write{height:32mm}.p1 .four td{height:44mm}.p2 .cards{grid-template-columns:1fr 1fr}.p2 .cards div{height:55mm;min-height:0}.paper *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
 .tel{white-space:nowrap}.teach{background:#ffffffe6;border-radius:10px;padding:6px 14px;margin-top:6px}
+.stopper { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; margin: 4px 0 12px; text-align: center; }
+.stopper b { font-variant-numeric: tabular-nums; }
+.stopper .btn, .stopper .pick { min-width: 84px; }

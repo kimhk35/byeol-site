@@ -76,3 +76,13 @@ dialog.wide{width:min(1120px,calc(100vw - 28px))}.trail{display:grid;grid-templa
 .stopper { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; margin: 4px 0 12px; text-align: center; }
 .stopper b { font-variant-numeric: tabular-nums; }
 .stopper .btn, .stopper .pick { min-width: 84px; }
+
+/* 쉬운 글과 큰 글자, 처음과 끝 질문 */
+.big .panel,.big .title,.big .sheet{zoom:1.22}.big:not(.tall) .panel{width:min(480px,38vw)}
+.gloss{border-top:1px solid var(--line);margin:12px 0 0;padding-top:8px;font-size:16px}.gloss div{display:flex;gap:10px;padding:2px 0}.gloss dt{color:var(--deep);white-space:nowrap}
+.easy .panel p,.easy .panel .rules li,.easy .words{line-height:1.8}
+.q3{border:0;border-top:1px solid var(--line);margin:0;padding:12px 0 6px}.q3 legend{float:left;width:100%;padding:0 0 8px;font-weight:600}.q3 div{clear:both;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.both{border-top:1px solid var(--line);padding:12px 0 4px}.both p{margin:0 0 8px}.was b{color:var(--deep);margin:0 14px 0 4px}
+.poll table{width:100%;border-collapse:collapse;font-size:17px}.poll th,.poll td{border-top:1px solid #b9c2dc;padding:7px 10px;text-align:left}.poll td{white-space:nowrap;font-variant-numeric:tabular-nums}.poll tbody th{font-weight:600}
+@media(max-width:560px){.poll{overflow:auto}#ear{gap:6px}.tall .mini{padding:7px 10px}}
+.big:not(.tall) .title{bottom:8vh}.q3 .pick{white-space:nowrap;font-size:16px;border-left-width:10px;border-right-width:10px}

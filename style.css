@@ -95,3 +95,18 @@ dialog.wide{width:min(1120px,calc(100vw - 28px))}.trail{display:grid;grid-templa
 .note{position:absolute;left:20px;bottom:78px;width:min(400px,44vw);background:#fffffff5;border-left:6px solid var(--green);border-radius:12px;padding:12px 18px;box-shadow:0 6px 22px #1b254045;pointer-events:auto;cursor:pointer}.note[hidden]{display:none}.note b{color:var(--deep)}.note p{margin:2px 0 0}
 .tall .note{left:12px;right:12px;width:auto;bottom:calc(54dvh + 70px);padding:9px 14px;line-height:1.5}.big .note{zoom:1.15}
 @media print{#look{display:none}}
+
+/* 화질 고르기 */
+[data-view=gate] #load{display:none}.gate{left:50%;right:auto;translate:-50% -52%;width:min(560px,calc(100vw - 32px))}.tall .gate{translate:none}
+.lookpick b{font-weight:600}.lookpick em{font-style:normal;font-weight:600;font-size:14px;background:var(--deep);color:#fff;border-radius:6px;padding:2px 9px;margin-left:9px}.lookpick em.cur{background:var(--mist);color:var(--deep)}.lookpick small{display:block;font-size:15px;color:var(--soft)}
+.tall[data-view=gate] #main{inset:0}.tall[data-view=gate] #ear{display:none}
+
+.speaking .words,blockquote.speaking{background:#dfeaff;box-shadow:0 0 0 6px #dfeaff;border-radius:4px}
+.myturn .words,blockquote.myturn{background:#fff1b8;box-shadow:0 0 0 6px #fff1b8;border-radius:4px}
+.myturn .by::after{content:'소리 내어 읽어요';margin-left:10px;padding:1px 9px;border-radius:99px;background:#f0b429;color:#2b2000;font-weight:600;font-size:.88em;white-space:nowrap}
+p.speaking,h3.speaking,li.speaking[data-w=n],.know>.speaking{background:#dfeaff;box-shadow:0 0 0 6px #dfeaff;border-radius:4px}
+.crew{grid-template-columns:repeat(4,1fr)}.crew.c3{grid-template-columns:repeat(3,1fr)}.crew .pick{white-space:nowrap}.title .crewq{margin:8px 0 4px;font-size:17px}.title .crewn{margin:0 0 8px}
+body:not(.tall) .title{left:3vw;bottom:max(88px,11vh);width:min(400px,33vw)}body:not(.tall) .title h1{font-size:clamp(34px,min(6vw,9.5vh),80px)}
+@media(max-height:760px){body:not(.tall) .title .lead{font-size:17px;margin:4px 0 8px}body:not(.tall) .title .lead br{display:none}body:not(.tall) .title .kick{display:none}body:not(.tall) .title .grades{margin-bottom:4px}}
+.big:not(.tall) .title{zoom:1.1;bottom:80px}.big:not(.tall) .title .lead br{display:none}
+.stick{position:sticky;bottom:-8px;z-index:2}
